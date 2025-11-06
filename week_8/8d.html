@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let obj = {
+            Name: "Rahamthulla",
+            City:"Eluru" ,
+            Phoneno: 123456789
+        };
+        for(let key in obj){
+            document.write(key + ":"+obj[key]+"<br>");
+        }
+        Object.entries(obj).forEach(([key, value]) => {
+            document.write(key + " : " + value + "<br>");
+        });
+        for (let [key, value] of Object.entries(obj)) {
+            document.write(key + " : " + value + "<br>");
+        }
+        
+    </script>
+</body>
+</html>

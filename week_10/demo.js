@@ -1,0 +1,10 @@
+const http = require("http");
+
+const server = http.createServer((req,res) => {
+    res.writeHead(200,{"content-Type" : "text/plain"});
+    res.end("BOSS");
+});
+
+server.listen(3000, () =>{
+    console.log("Server running ar http://localhost:3000/");
+});

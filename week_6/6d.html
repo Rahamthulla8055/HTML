@@ -1,0 +1,28 @@
+<html>
+  <head>
+    <title>Vote Eligible</title>
+  </head>
+  <body>
+    <h1>Vote Eligibility</h1>
+    <table border="1" cellpadding="10px">
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Eligibility</th>
+      </tr>
+      <tr>
+        <td id="name"></td>
+        <td id="age"></td>
+        <td id="result"></td>
+      </tr>
+    </table>
+    <script>
+      let name=prompt("Enter Your name :");
+      let age=prompt("Enter Your Age");
+      let result=(age>=18)?"Eligible":"Not Eligibile";
+      document.getElementById("name").innerText=name;
+      document.getElementById("age").innerText=age;
+      document.getElementById("result").innerText=result;
+    </script>
+  </body>
+</html>

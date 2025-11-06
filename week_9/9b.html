@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BOSS</title>
+        <style>
+        body {
+            text-align: center;
+            font-family: Algerian;
+        }
+        .btn{
+            font-family: Forte;
+        }
+    </style>
+    <script>
+        function input(message) {
+            return parseInt(window.prompt(message));
+        }
+
+        function fact() {
+            let a = input("Enter a number:");
+            let c = 1;
+            for (let i = 1; i <= a; i++) {
+                c *= i;
+            }
+           document.getElementById("output").innerHTML="Factorial of" +" "+a+" "+"is:"+c;
+        }
+
+        function fib() {
+            let n = input("Enter number of terms:");
+            let a = 0, b = 1;
+            let result = "";
+
+            if (n >= 1) result += a + " ";
+            if (n >= 2) result += b + " ";
+
+            for (let i = 3; i <= n; i++) {
+                let c = a + b;
+                result += c + " ";
+                a = b;
+                b = c;
+            }
+
+            document.getElementById("output").innerHTML =
+                "Fibonacci series (" + n + " terms):<br>" + result;
+        }
+    </script>
+</head>
+<body>
+    <div>
+        <button class="btn" onclick="fact()">Factorial</button>
+        <button class="btn" onclick="fib()">Fibonacci</button>
+    </div>
+    <hr>
+    <div id="output"></div>
+</body>
+</html>

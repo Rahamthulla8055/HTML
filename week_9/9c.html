@@ -1,0 +1,77 @@
+<html>
+<head>
+    <style>
+    body {background-color: rgb(255, 255, 205);}
+    table{
+        background-color: rgb(202, 255, 248);
+        margin:auto;
+        /* Removed border-collapse */
+        width: auto;
+        border: 1px solid black; /* Added a border to the table */
+        border-radius: 15px; /* Border radius will now work */
+        overflow: hidden;
+    }
+    th,td{
+        padding:7px;
+        
+    }
+    h1{
+        font-size:xx-large;
+        text-align: center;
+    }
+</style>
+<script>
+    function checkname(firstName)
+    {
+        if(firstName.length<6){document.write("User Name must be six characters long");}
+        else if(firstName[0]>='0'&&firstName<='9'){document.write("First letter must be an alphabet");}
+    }
+    function checkcontact(contact)
+    {
+        if(contact<1000000000){window.alert("phone number must be 10 digits");}
+        
+    }
+    
+    function Register(){
+        var firstName=document.getElementById("firstName").value;
+        var contact=parseInt(document.getElementById("phn").value);
+        var mail=document.getElementById("mail").value;
+        var pass=document.getElementById("key").value;
+        checkname(firstName);
+        checkcontact(contact);
+        document.write("Registraion successfull!!");
+        }
+</script>
+
+    <body>
+        <h1><b>Application Form</b></h1>
+        <form>
+    <table class="exp">
+        <tr>
+            <td>Name: </td>
+            <td><input type="text" id="firstName" /></td><br>
+        </tr>
+        <tr>
+            <td>Mobile Number: </td>
+            <td><input type="text" id="phn"/></td><br>
+        </tr>
+        <tr>
+            <td>Email: </td>
+            <td><input type="email" id="mail" value="Ex:- xxxxxxxx@gmail.com" /></td><br>
+        </tr>
+        <tr>
+            <td>Password: </td>
+            <td><input type="password" id="key" ></td><br>
+        </tr>
+        <tr> 
+            <td colspan="2">
+                <div style="text-align: right;">
+                    <input type="button" value="Register" onclick="Register()"/>
+                </div>
+            </td>
+        </tr>
+    </table>
+</form>
+    </body>
+</head>
+</html>

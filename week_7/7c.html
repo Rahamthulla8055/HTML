@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Methods Example</title>
+</head>
+<body>
+    <script>
+        var a = [10, 20, 30, 40, 50];
+        document.write("Original Array: " + a + "<br><br>");
+
+        document.write("Length: " + a.length + "<br>");
+
+        a.push(60);
+        document.write("After push(60): " + a + "<br>");
+
+        a.pop();
+        document.write("After pop(): " + a + "<br>");
+
+        a.unshift(5);
+        document.write("After unshift(5): " + a + "<br>");
+
+        a.shift();
+        document.write("After shift(): " + a + "<br>");
+
+        document.write("indexOf(30): " + a.indexOf(30) + "<br>");
+
+        document.write("includes(40): " + a.includes(40) + "<br>");
+
+        a.reverse();
+        document.write("After reverse(): " + a + "<br>");
+
+        a.sort((x, y) => x - y);  
+        document.write("After sort(): " + a + "<br>");
+
+        a.splice(2, 0, 25); 
+        document.write("After splice(2, 0, 25): " + a + "<br>");
+
+        var sliced = a.slice(1, 4);
+        document.write("slice(1,4): " + sliced + "<br>");
+
+        document.write("join('-'): " + a.join('-') + "<br>");
+
+        document.write("toString(): " + a.toString() + "<br>");
+
+        var mapped = a.map(x => x * 2);
+        document.write("map(x => x * 2): " + mapped + "<br>");
+
+        var filtered = a.filter(x => x > 25);
+        document.write("filter(x > 25): " + filtered + "<br>");
+    </script>
+</body>
+</html>
